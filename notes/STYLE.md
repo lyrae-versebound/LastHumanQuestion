@@ -30,7 +30,7 @@ Frank Herbert’s world enters through power, ecology and the long consequences 
 
 - Let a pause change what someone dares to say next. If Moneo can infer the danger from the order of two sentences, give the reader both sentences.
 - A scarcity should have a visible consequence. The first effect of spice-free travel might be a Guild official waiting outside a door that used to open for him.
-- Use an occasional invented journal fragment. Let its author have a grievance, a blind spot or a reason to make himself look wise. The [opening sketch](../origins/The-Guilds-Apology-Sketch.md) is one candidate.
+- Use an occasional invented journal fragment. Let its author have a grievance, a blind spot or a reason to make himself look wise. Compare the emperor’s reputation in the [sketch](../origins/The-Guilds-Apology-Sketch.md) with a child’s question in the [published opening](../story/part-01/01-the-guilds-apology.md).
 
 ## The ship and the investigation
 

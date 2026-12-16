@@ -6,11 +6,15 @@
 
 ## Moneo Atreides
 
-For [the opening chapter](OUTLINE.md#1-the-guilds-apology), let the reader borrow Moneo’s skill at detecting danger in good manners. He knows whose signature carries weight, which minister would be flattered by the address and which clerk might pay for a badly chosen word. He has to decide what to tell Leto first.
+In [Chapter 1](../story/part-01/01-the-guilds-apology.md) Moneo puts two fingers across the paper, returning Vey’s earlier gesture. He has already promised the emperor’s protection when he goes to ask for it. Keep that small capacity for disobedience.
 
-His most intimate political knowledge concerns his daughter. A look on Leto’s face can make him think of Siona well before he has any reason to connect her to a ship. Keep a father’s fear distinct from a prescient observation.
+Moneo recognizes a look on Leto’s face. Only twice has he seen it before, both times in connection with his daughter. He gives us no explanation. Later, [Moneo offers the Ixian explanation](../story/part-02/The-Fourth-Passenger.md#the-investigation) for the detective.
 
-Later, [Moneo offers the Ixian explanation](../story/part-02/The-Fourth-Passenger.md#the-investigation) for the detective. He has ample reason to know what Ix can build.
+## Tavin Vey
+
+An elderly Guild factor, an old adversary and a friend of Moneo’s. He remembers the wine they drank the day Moneo granted him a travel permit. Moneo remembers the flourish on his signature. Vey’s brother was alive on Chusuk at last word.
+
+Vey knows exactly how to conceal a failure of the Guild’s monopoly. He wrote the safer version himself. He risks his position to ask the strangers about passage. Leto authorizes his detention for protection. We have yet to see Vey formally resign or receive an answer.
 
 ## Siona Atreides
 

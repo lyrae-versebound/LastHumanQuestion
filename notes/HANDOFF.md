@@ -1,29 +1,19 @@
-# Writing desk · Part I, Chapter 1
+# Writing desk · Part I, Chapter 2
 
-**Next session — write The Guild’s Apology.** Start with [the opening sketch](../origins/The-Guilds-Apology-Sketch.md). The [Part I outline](OUTLINE.md#1-the-guilds-apology) gives it a scene to grow into. No chapter has been published yet.
+**Next session — A Navigational Discrepancy.** Read [The Guild’s Apology](../story/part-01/01-the-guilds-apology.md), then turn the clock back to the jump aboard the *Far Star*. The next viewpoint is Golan Trevize. See the [outline](OUTLINE.md#2-a-navigational-discrepancy) and [voice guide](STYLE.md#the-ship-and-the-investigation).
 
-## What Moneo has in his hands
+## What the two sides know
 
-One communication. A ship is present. The Guild denies carrying it. It wants something from the emperor badly enough to apologize. Moneo has spent a lifetime reading the order in which powerful people arrange facts. Today he must decide in what order to repeat them.
+In the last chapter, Moneo heard the strangers wanted to know the name of the planet. Start aboard the ship early enough to discover why a competent pilot had to ask. The Guild’s fifty-three minutes measure time since its first observation. They do not give the ship’s arrival time.
 
-**A possible choice.** A routine request for custody sits on the first page. An apparently minor admission on the last page makes that request extraordinary. Moneo can grant the Guild time to take charge or get the emperor’s ear first. Give the delay a human cost. The official waiting for his answer has a name.
+One possibility is to let Trevize and the computer agree on every calculation. Give Bliss an independent way to notice something missing and Pelorat a chance to recognize a word the others have misunderstood. Keep the argument practical. Somebody on the ground wants a reply.
 
-## What to keep from the sketch
+## Promises to keep
 
-- The pleasure of watching Moneo recognize the one diplomatic courtesy that ought to terrify him.
-- Leto declining to read the communication. He wants Moneo to tell him.
-- A silence Moneo cannot classify, followed by the expression he associates with Siona. End close to that recognition.
+- Settle [the departure from the Moon](CANON.md#the-far-star) before drafting. Account for Fallom, Daneel’s condition and what Bliss believes she promised. Trevize, Pelorat and Bliss must be the three people Siona records at the landing.
+- The question about passage to Chusuk comes from [Tavin Vey](CAST.md#tavin-vey). Leto has authorized Moneo to ask. Decide when it reaches the ship and who hears it. The travelers have no reason yet to know what a ticket would mean to Vey.
+- Save the actual landing for Chapter 3. Idaho already has orders to notice small things. Siona needs her own reason to be there. Leave the later [passenger discrepancy](../story/part-02/The-Fourth-Passenger.md#a-detective-arrives) for Part II.
 
-The sketch counts the times Moneo has seen that expression and invents an attempt on his life. Keep those details only if the chapter can earn them. Its private-journal epigraph is our invention.
+The proposed chapter file is `story/part-01/02-a-navigational-discrepancy.md`. Keep the draft for review until it is ready to publish. The [Part III bookmark](../story/part-03/README.md) preserves the later stopping point.
 
-## Before drafting
-
-Choose where this falls in relation to Siona’s desert test. Check the [book landmarks](CANON.md#arrakis) and [Moneo’s viewpoint](CAST.md#moneo-atreides). The ship’s arrival can change the timetable of events, but we should know which memories Moneo brings into the room.
-
-The Guild can report the limits of its records. Save the demonstration of how the ship actually travels for Trevize. No one in this chapter needs to say “parallel universe.”
-
-## Keep the two timelines straight
-
-Our next file, once the chapter is ready, is `story/part-01/01-the-guilds-apology.md`. The furthest scene already written is [the end of Part II](../story/part-02/The-Fourth-Passenger.md#meanwhile-beneath-the-sands-of-arrakis). We saved the [Part III bookmark](../story/part-03/README.md), including the earlier idea about giving Pelorat a voice. Leave that scene for later.
-
-[Decisions](DECISIONS.md) · [Voice guide](STYLE.md) · [Continuity](CONTINUITY.md) · [Open questions](QUESTIONS.md) · [Repository guide](../AGENTS.md)
+[Decisions](DECISIONS.md) · [Continuity](CONTINUITY.md) · [Open questions](QUESTIONS.md) · [Repository guide](../AGENTS.md)

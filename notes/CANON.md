@@ -8,9 +8,9 @@
 
 **Frank Herbert · *God Emperor of Dune*.** Use the theft of Leto’s journals, the journey to Onn, Siona’s encounter with the current Duncan, the desert test and the journey toward the wedding as landmarks. Moneo serves Leto and is Siona’s father. The two loyalties need to be felt in his handling of a single letter. The [plot summary](https://www.supersummary.com/god-emperor-of-dune/summary/) can help locate the relevant scenes.
 
-**Proposed point of divergence.** Try the days after Siona’s desert test, while Leto and Moneo are still alive and before the bridge. This gives Siona and Duncan a shared past. Allow the arrival to interrupt the wedding timetable. Account for Hwi’s whereabouts even if she never enters the opening scene. This placement is open for discussion.
+**Our point of divergence.** [The Guild’s Apology](../story/part-01/01-the-guilds-apology.md) takes place shortly after Siona’s desert test, before the bridge. Moneo remembers Siona washing sand from her hair two nights earlier. He infers from the embroidery by the Royal Cart that Hwi has been there.
 
-**Ours.** The Guild’s apology, the request for custody and Moneo’s private-journal epigraph are inventions for Part I. Treat Siona’s difficulty being seen by prescience as a specific property. Her experience with the visitor in [the experiment](../story/part-02/The-Fourth-Passenger.md#group-three--siona) is our extension of the idea. She can still be influenced.
+**Our inventions.** Tavin Vey, the Guild’s claim to custody, Moneo’s journal entry and Leto’s account of the onion grower belong to this story. Moneo recognizes a look he associates with his daughter. The reason Leto looked through the ship remains open. Siona’s experience in [the experiment](../story/part-02/The-Fourth-Passenger.md#group-three--siona) is a separate observation.
 
 **Keep the editions straight.** Frank Herbert’s six novels are the starting point for this history. Identify any later borrowing from Brian Herbert and Kevin J. Anderson by book. If we use Omnius or Erasmus, label that choice as a contribution from the expanded continuity. Keep screen adaptations separate. An invented explanation for the sandtrout does not settle what Frank Herbert meant to write next.
 

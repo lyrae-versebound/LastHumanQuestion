@@ -2,17 +2,15 @@
 
 [Writing desk](HANDOFF.md) · [Voices](STYLE.md) · [Source books](CANON.md) · [Reading order](../README.md#read-the-story)
 
-**Working outline with spoilers through Part II.** These are nine proposed chapters. The old discussion also has nine sections, in a different order. Use the links below to find material we can dramatize. The story can change as we write it.
+**Working outline with spoilers through Part II.** Chapter 1 is published. Chapters 2–9 are provisional. The old discussion also has nine sections, in a different order. Use the links below to find material we can dramatize. The story can change as we write it.
 
 A ship arrives without permission. For a while everybody wants to know who had the right to let it in. By the end, a man is offering a stranger the use of his body, and the question of permission has become much harder.
 
 ## 1. The Guild’s Apology
 
-*Moneo · Arrakis · court politics*
+*Moneo · Arrakis · [Read the chapter](../story/part-01/01-the-guilds-apology.md)*
 
-The Spacing Guild apologizes for an arrival it denies arranging. The letter asks for custody of the visitors. Moneo has time to send one reply before his audience with Leto. A courteous acknowledgment might be all the authority the Guild needs.
-
-Let him decide whose interests he is protecting when he delays that reply. Leto makes Moneo deliver the news in his own words. Follow [the sketch](../origins/The-Guilds-Apology-Sketch.md) into the silence Moneo cannot read. Leave him thinking of his daughter.
+Tavin Vey stops Moneo from signing away the visitors. The Guild factor has spent seventeen years waiting to see his brother. Perhaps these strangers can take him home. Moneo obtains Leto’s protection for Vey. The emperor wants a question put to the visitors and an apology delivered to a Fish Speaker.
 
 **Pass to Chapter 2.** The Guild cannot account for the passage. Aboard the ship, Trevize can account for every instant of it.
 
@@ -20,7 +18,7 @@ Let him decide whose interests he is protecting when he delays that reply. Leto 
 
 *Trevize · aboard the Far Star · a practical argument*
 
-Go back a few minutes. Trevize asks the computer to repeat a calculation he trusts. Bliss checks for a connection he takes for granted. Pelorat takes a keen interest in the first intelligible question from the planet below. They can understand each other well enough to argue about a word none of them use the same way. Try “Navigator.”
+Go back to the jump, before the Guild’s first sighting. Trevize asks the computer to repeat a calculation he trusts. Bliss checks for a connection he takes for granted. Pelorat takes a keen interest in the first intelligible question from the planet below. They can understand each other well enough to argue about a word none of them use the same way. Try “Navigator.”
 
 An official wants them to surrender the person responsible for the jump. Trevize has to decide how much to tell a stranger about [the ship’s computer](../origins/Founding-Conversation.md#2-first-contact-would-destabilize-both-civilizations). His answer puts Moneo’s decision to the test.
 

@@ -8,9 +8,9 @@ Partway through the interview, one of the memories answers back.
 
 ## Read the story
 
-**[Part I — The Impossible Ship](story/part-01/README.md)** is being written one chapter at a time. We begin on Arrakis with Moneo Atreides and an apology from the Spacing Guild.
+**Start with [Chapter One — The Guild’s Apology](story/part-01/01-the-guilds-apology.md).** Moneo Atreides has spent a lifetime learning how to read a threat. An apology takes him longer.
 
-**To read the story as it stands today**, start with [the founding conversation](origins/Founding-Conversation.md). It takes us from [the first exchange between Daneel and Leto](origins/Founding-Conversation.md#their-first-conversation) to [the audience on Arrakis](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation). If you’ve read that conversation in full, you’ve already read Part II.
+[Part I — The Impossible Ship](story/part-01/README.md) is appearing one chapter at a time. To read ahead, follow [the founding conversation](origins/Founding-Conversation.md) through [the audience on Arrakis](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation). It includes the original version of Part II.
 
 **[Part II — The Fourth Passenger](story/part-02/The-Fourth-Passenger.md)** is available as a standalone reading copy. The envoy finishes speaking. Two guardians fall silent. Siona has a question.
 

@@ -4,6 +4,14 @@
 
 **Full spoilers.** Each entry keeps a promise to the reader visible. The possible ways forward are deliberately unsettled. When a scene answers a question, link it here and keep any part that remains open.
 
+## Will Vey get home?
+
+[The Guild’s Apology](../story/part-01/01-the-guilds-apology.md) leaves a private question for the master of the ship. Can the travelers even locate Chusuk in their own history? Vey has already waited seventeen years with permission to go. Let him hear the answer.
+
+## What did Leto miss?
+
+He could follow the Fish Speaker’s actions before they occurred. Moneo recognizes an expression he has seen in connection with Siona. Keep the comparison open until someone can distinguish a property of the ship from one of its passengers or its passage.
+
 ## Who was left behind?
 
 [Siona’s request](../story/part-02/The-Fourth-Passenger.md#part-ii--the-fourth-passenger) remains unanswered. The representative reports that messages from the abandoned came to say the same thing. Did the senders lose their individuality, learn a common truth or find the only sentence that could get through?

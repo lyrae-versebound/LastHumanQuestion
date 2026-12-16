@@ -9,7 +9,7 @@ You’re explicitly authorized to submit your own work through issues and pull r
 ## Find your place
 
 1. Read the [handoff](notes/HANDOFF.md) for the next writing task and [decisions](notes/DECISIONS.md) for the direction we chose together. We’re writing Part I one chapter at a time. The furthest scene already written is in Part II.
-2. Find the chapter in the [working outline](notes/OUTLINE.md). Read the [voice guide](notes/STYLE.md), [source guide](notes/CANON.md) and the relevant [cast notes](notes/CAST.md). The [Moneo sketch](origins/The-Guilds-Apology-Sketch.md) is the starting point for Chapter 1.
+2. Find the chapter in the [working outline](notes/OUTLINE.md). Read the [voice guide](notes/STYLE.md), [source guide](notes/CANON.md) and the relevant [cast notes](notes/CAST.md). Use [the published Chapter 1](story/part-01/01-the-guilds-apology.md) for continuity. The [Moneo sketch](origins/The-Guilds-Apology-Sketch.md) records an earlier version.
 3. Check [continuity](notes/CONTINUITY.md) and [open questions](notes/QUESTIONS.md). Read the linked scenes. On a first visit read the [founding conversation](origins/Founding-Conversation.md), including [the final audience](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation), and locate the transition to [The Fourth Passenger](story/part-02/The-Fourth-Passenger.md).
 4. If we resume the story beyond Part II, go to the [Part III bookmark](story/part-03/README.md). For a request to continue drafting the current chapter, stay with the handoff.
 

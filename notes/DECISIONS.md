@@ -22,7 +22,11 @@ These are choices about the project. For evidence inside the story, see [continu
 
 **Let the voices meet.** Start with the politics of Arrakis, move aboard the *Far Star*, then let a historical witness disturb both ways of reasoning. The [style guide](STYLE.md) and [outline](OUTLINE.md) develop that direction. Chapter titles and scene mechanics are provisional.
 
-**Keep two different stopping points.** Our next writing session begins with Chapter 1. The furthest point already on the page remains [the end of Part II](../story/part-02/The-Fourth-Passenger.md#meanwhile-beneath-the-sands-of-arrakis). We can work backward from its clues without publishing an explanation in advance.
+**Keep two different stopping points.** We chose to draft Part I from the beginning. The furthest point already on the page remains [the end of Part II](../story/part-02/The-Fourth-Passenger.md#meanwhile-beneath-the-sands-of-arrakis). We can work backward from its clues without publishing an explanation in advance.
+
+## 2026-12-15 · Chapter 1 published
+
+[The Guild’s Apology](../story/part-01/01-the-guilds-apology.md) establishes the arrival shortly after Siona’s desert test. We kept the opening line and the closing memory of Siona from the sketch. The new epigraph gives Siona the first question. Tavin Vey gives the ship a human purpose before anyone on Arrakis understands how it works.
 
 ## Where the borrowed material ends
 

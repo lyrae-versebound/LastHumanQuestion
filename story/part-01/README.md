@@ -4,9 +4,12 @@
 
 The Spacing Guild has sent the God Emperor an apology. Moneo Atreides has spent a lifetime learning how to read a threat. This takes him longer.
 
-## Chapter 1 · The Guild’s Apology
+## Chapters
 
-We’re developing the first chapter. You can read the [early opening sketch](../../origins/The-Guilds-Apology-Sketch.md) now. We’ll add the finished chapters here as they appear.
+1. [The Guild’s Apology](01-the-guilds-apology.md)
+2. *A Navigational Discrepancy* — in development
+
+After Chapter 1, you can compare the [original opening sketch](../../origins/The-Guilds-Apology-Sketch.md) with the published version.
 
 ## Read ahead
 

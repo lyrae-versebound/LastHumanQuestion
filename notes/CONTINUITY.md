@@ -8,9 +8,21 @@
 
 The [original discussion of Part I](../origins/Founding-Conversation.md) blends a conversation, imagined scenes and possible outcomes. The [Yithian audience](../origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation) leads directly into [Part II](../story/part-02/The-Fourth-Passenger.md#part-ii--the-fourth-passenger). The [proposed settlement](../origins/Founding-Conversation.md#8-the-two-guardians-finally-cooperate) remains a possibility. Daneel and Leto are still arguing over Galaxia and the Scattering.
 
-For the [Part I rewrite](OUTLINE.md), the interviews and warning below are planned beats drawn from the conversation. The established scenes begin with Siona’s question in Part II. Once a chapter is published, link its evidence here. Keep a claim tied to the speaker who made it.
+[Chapter 1](../story/part-01/01-the-guilds-apology.md) and [The Fourth Passenger](../story/part-02/The-Fourth-Passenger.md) are published narrative. The interview and warning in the table below still come from the founding conversation. Keep those provisional scenes distinct from what the reader has witnessed.
 
 The two guardians have opposite fears. A single exchange might put all of Galaxia within reach of a hostile mind. A scattered population might die alone before anyone realizes it needs help. In the imagined settlement, some communities could choose to live permanently beyond Daneel’s reach.
+
+## The Guild’s Apology
+
+[Chapter 1](../story/part-01/01-the-guilds-apology.md) gives us three accounts of the arrival.
+
+| Witness | Account | Limit |
+|---|---|---|
+| Tavin Vey | The Guild first observed the vessel fifty-three minutes before he tells Moneo. A Fish Speaker saw it earlier. The Guild accounted for every Navigator twice. | The time of arrival and the means of travel are still unknown. |
+| Moneo | He withholds acknowledgment of the shipment and secures protection for Vey. He reports that the strangers asked the name of the planet. | He never speaks directly to the visitors in this chapter. |
+| Leto | Yesterday he saw the Fish Speaker point out the ship this morning. He says he looked right through it. | He saw her actions. Moneo’s comparison with Siona leaves the cause open. |
+
+Leto orders Idaho to meet the visitors and record even seemingly trivial details. He wants Vey to learn the answer about passage to Chusuk before the Guild does. He also asks Moneo to convey an apology to the Fish Speaker. None of those errands has been shown completed.
 
 ## The audience and the two investigations
 
