@@ -34,3 +34,5 @@ The latest request sets the task. A discussion can stay a discussion. If asked t
 When publishing an installment, add its link to the [reading order](README.md#read-the-story). Record only the changes to evidence, character knowledge and open questions, with links to the scene. Replace the current handoff with the new stopping point. Record durable creative decisions in the decision log when we make them. Keep alternatives labeled.
 
 For a notes-only change, edit the relevant note. Before pushing, read the diff, follow changed links and check that the README still protects the twists. Confirm that only intended public files changed. There is no software build.
+
+Each push [requests a backup](.github/workflows/notify-backup.yml) automatically. A successful request means the backup job was started. Verify the saved commit in the recovery archive before reporting that a backup is complete.
