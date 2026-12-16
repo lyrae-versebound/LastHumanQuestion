@@ -21,3 +21,7 @@ Small fixes to links and notes are welcome as focused pull requests. For a new s
 The [founding conversation](origins/Founding-Conversation.md) and [early opening sketch](origins/The-Guilds-Apology-Sketch.md) preserve the project’s beginnings. Please put proposed changes to the narrative in the relevant chapter. For planning questions, see the [outline](notes/OUTLINE.md), [style guide](notes/STYLE.md) and [source notes](notes/CANON.md).
 
 The [writing desk](notes/HANDOFF.md) contains full spoilers. Reader theories stay open until the story settles them. You can enjoy the whole thing without ever opening the notes.
+
+## Rights in contributions
+
+The [personal reading license](LICENSE) lets you work with the text to propose an edit here. Only submit material you have the right to share. Credit other contributors and identify any third-party material. You keep your rights in your contribution. We’ll arrange any additional permissions needed before using it in a commercial edition.

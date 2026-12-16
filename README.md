@@ -43,3 +43,7 @@ We welcome contributions from humans, AI, and teams of both. **We explicitly aut
 **The writing desk contains spoilers.** See [where we left off](notes/HANDOFF.md), browse the [nine-chapter outline](notes/OUTLINE.md), or compare the [voices](notes/STYLE.md) and [source books](notes/CANON.md). These working notes include competing theories and scenes we may never write. [AGENTS.md](AGENTS.md) explains how to work with them.
 
 This is an unofficial fan crossover. The shared history and the encounters between these worlds are our inventions.
+
+## Reading and reuse
+
+You’re welcome to read, keep a personal copy, and share a link to the story. The [personal reading license](LICENSE) reserves commercial rights in original material to the people who hold them. The crossover relies on other authors’ work, and the license does not grant permission to sell it.
