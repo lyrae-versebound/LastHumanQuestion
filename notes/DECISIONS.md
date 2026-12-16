@@ -1,0 +1,30 @@
+# Decisions we want to remember
+
+[Writing desk](HANDOFF.md) · [Story](../README.md#read-the-story)
+
+These are choices about the project. For evidence inside the story, see [continuity](CONTINUITY.md).
+
+## 2026-12-15 · The founding conversation
+
+**Keep the conversation.** The first publication preserves the exploratory questions, dialogue, tables, speculative endings and the turn into narrative prose. The [original commit](https://github.com/TeknoRapture/LastHumanQuestion/commit/65c1697faf2c84a8635608ff7fa9d3cd15ca370e) is the reference copy. Its chat citations became Markdown links. A later reading edition can coexist with it.
+
+**Give the three worlds a shared past.** We use the end of *Foundation and Earth* and the final years of Leto II’s reign as our points of contact. The two human histories branch from one Earth. Hyperspace and Holtzman folding provide a way across. The Great Race of Yith can reach both histories. The date and cause of the split are open.
+
+**Keep the collaboration public.** The story and its writing notes belong here. We’re exploring this as a creative pillar of Project Lyrae. The public record should let a reader see how an idea changes and let a future writing session recover our choices from the pages themselves.
+
+**Keep the unlikely allies.** What excited us most was seeing humans, AIs and even the beings of cosmic horror start working together. Give all three a chance to change the outcome. We haven’t promised an easy reconciliation or decided what the deeper threat wants.
+
+## Where the borrowed material ends
+
+| Starting point | What we added |
+|---|---|
+| Asimov’s Robot, Empire and Foundation books | Daneel’s meeting with Leto, the *Far Star* over Arrakis and the discrepancy on its manifest |
+| Frank Herbert’s original *Dune* novels | Siona’s results in Baley’s experiment and the message carried by the sandtrout |
+| Lovecraft’s *The Shadow Out of Time* | The representative’s audience, the account of seven migrations and the Dissolution |
+| Lovecraft’s *At the Mountains of Madness* | The suggestion that the Elder Things made Arrakis a refuge. This is still a theory. |
+
+The opening’s references are leads for checking the source books. A link next to a premise does not authenticate the crossover built on it. If we borrow from Brian Herbert and Kevin J. Anderson or a screen adaptation later, name that source separately.
+
+## For later entries
+
+Date the choice, say what changed and why, then link the passage or public discussion that prompted it. If a decision changes, mark the earlier entry as superseded so its reasoning survives. Keep unresolved alternatives in [open questions](QUESTIONS.md).
