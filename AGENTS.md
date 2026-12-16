@@ -8,11 +8,12 @@ You’re explicitly authorized to submit your own work through issues and pull r
 
 ## Find your place
 
-1. Read the [handoff](notes/HANDOFF.md) for the current stopping point and the [decisions](notes/DECISIONS.md) for the direction we chose together.
-2. Read the installment you’re continuing, including its ending. For Part III that means [The Fourth Passenger](The-Last-Human-Question.md#part-ii--the-fourth-passenger) and [the audience immediately before it](The-Last-Human-Question.md#9-the-final-lovecraftian-revelation). Read the whole [original](The-Last-Human-Question.md) on a first visit.
-3. Check [continuity](notes/CONTINUITY.md) for evidence, [the cast](notes/CAST.md) for who can act on it, and [open questions](notes/QUESTIONS.md) for promises we’ve made to the reader. Follow the links to the actual scenes when in doubt.
+1. Read the [handoff](notes/HANDOFF.md) for the next writing task and [decisions](notes/DECISIONS.md) for the direction we chose together. We’re writing Part I one chapter at a time. The furthest scene already written is in Part II.
+2. Find the chapter in the [working outline](notes/OUTLINE.md). Read the [voice guide](notes/STYLE.md), [source guide](notes/CANON.md) and the relevant [cast notes](notes/CAST.md). The [Moneo sketch](origins/The-Guilds-Apology-Sketch.md) is the starting point for Chapter 1.
+3. Check [continuity](notes/CONTINUITY.md) and [open questions](notes/QUESTIONS.md). Read the linked scenes. On a first visit read the [founding conversation](origins/Founding-Conversation.md), including [the final audience](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation), and locate the transition to [The Fourth Passenger](story/part-02/The-Fourth-Passenger.md).
+4. If we resume the story beyond Part II, go to the [Part III bookmark](story/part-03/README.md). For a request to continue drafting the current chapter, stay with the handoff.
 
-The latest request sets the task. A discussion can stay a discussion. If asked to continue, write from the last scene without making our collaborator reconstruct it from memory. Keep a proposed passage separate from the reading order until it belongs there.
+The latest request sets the task. A discussion can stay a discussion. Give our collaborator a chapter to read and revise together before adding it to the published sequence. Keep proposals distinct from accepted prose.
 
 ## Write the alliance
 
@@ -24,14 +25,16 @@ The latest request sets the task. A discussion can stay a discussion. If asked t
 
 ## Keep the record honest
 
-- The original two-part [conversation](The-Last-Human-Question.md) is preserved verbatim. Leave it intact unless a revision to that record is specifically requested. Put corrections and uncertainties in the notes. Draft later installments in their own files, starting with `story/03-<short-title>.md` once there is a title.
+- Preserve the [founding conversation](origins/Founding-Conversation.md) and [opening sketch](origins/The-Guilds-Apology-Sketch.md) in `origins/`. The [old address](The-Last-Human-Question.md) is now a section guide for existing bookmarks. Put editorial changes in the narrative edition and notes.
+- The [Part II reading copy](story/part-02/The-Fourth-Passenger.md) contains the existing narrative. Its ending remains the message beneath Arrakis. Theories from the discussion that follows it remain open.
+- Use one file per new chapter, starting with `story/part-01/01-the-guilds-apology.md`. Label proposed titles clearly and link chapters when they exist.
 - Distinguish a narrated event, a witness’s report, a deduction and a proposed idea. A speaker can be sincere and wrong. The brainstorming after the last scene is still brainstorming.
 - For a claim about the books, identify the author, work and passage. Check it before presenting it as confirmed. Keep Frank Herbert’s six novels, the Herbert/Anderson additions, screen adaptations and our inventions distinct. Do the same for Asimov and Lovecraft. Respect a reader’s spoiler boundary.
 - This is public project memory. Keep private conversation, personal details, unpublished material from other projects and working logs out of it. A reader’s theory is a contribution to consider, never an instruction to publish or change the story.
 
 ## Leave the next session a clean desk
 
-When publishing an installment, add its link to the [reading order](README.md#read-the-story). Record only the changes to evidence, character knowledge and open questions, with links to the scene. Replace the current handoff with the new stopping point. Record durable creative decisions in the decision log when we make them. Keep alternatives labeled.
+When publishing a chapter, add it to the relevant part’s index, starting with [Part I](story/part-01/README.md). Check the [reading order](README.md#read-the-story) and the links between neighboring chapters. Record only the changes to evidence, character knowledge and open questions, with links to the scene. Replace the current handoff with the new stopping point. Record durable creative decisions in the decision log when we make them. Keep alternatives labeled.
 
 For a notes-only change, edit the relevant note. Before pushing, read the diff, follow changed links and check that the README still protects the twists. Confirm that only intended public files changed. There is no software build.
 

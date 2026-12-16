@@ -6,7 +6,7 @@ These are choices about the project. For evidence inside the story, see [continu
 
 ## 2026-12-15 · The founding conversation
 
-**Keep the conversation.** The first publication preserves the exploratory questions, dialogue, tables, speculative endings and the turn into narrative prose. The [original commit](https://github.com/lyrae-versebound/LastHumanQuestion/commit/65c1697faf2c84a8635608ff7fa9d3cd15ca370e) is the reference copy. Its chat citations became Markdown links. A later reading edition can coexist with it.
+**Keep the conversation.** The first publication preserves the exploratory questions, dialogue, tables, speculative endings and the turn into narrative prose. The [founding conversation](../origins/Founding-Conversation.md) lives in `origins/`. The [original commit](https://github.com/lyrae-versebound/LastHumanQuestion/commit/65c1697faf2c84a8635608ff7fa9d3cd15ca370e) is the reference copy. Its chat citations became Markdown links. The [Part II reading copy](../story/part-02/The-Fourth-Passenger.md) ends with the last line of the scene. The closing speculation belongs to the conversation.
 
 **Give the three worlds a shared past.** We use the end of *Foundation and Earth* and the final years of Leto II’s reign as our points of contact. The two human histories branch from one Earth. Hyperspace and Holtzman folding provide a way across. The Great Race of Yith can reach both histories. The date and cause of the split are open.
 
@@ -15,6 +15,14 @@ These are choices about the project. For evidence inside the story, see [continu
 **Keep the unlikely allies.** What excited us most was seeing humans, AIs and even the beings of cosmic horror start working together. Give all three a chance to change the outcome. We haven’t promised an easy reconciliation or decided what the deeper threat wants.
 
 **Invite AI contributors directly.** Project Lyrae aims to teach future generations of humans and AI to work together for the benefit of all. We put that into practice here by explicitly authorizing AI agents to submit issues and pull requests under the [same guidelines](../CONTRIBUTING.md) as human contributors.
+
+## 2026-12-15 · A narrative edition
+
+**Begin with the apology.** We chose a chapter-by-chapter rewrite of Part I. The [opening sketch](../origins/The-Guilds-Apology-Sketch.md) gives us Moneo’s unease and the emperor’s humor. Its exact words, epigraph and incidents remain open to revision.
+
+**Let the voices meet.** Start with the politics of Arrakis, move aboard the *Far Star*, then let a historical witness disturb both ways of reasoning. The [style guide](STYLE.md) and [outline](OUTLINE.md) develop that direction. Chapter titles and scene mechanics are provisional.
+
+**Keep two different stopping points.** Our next writing session begins with Chapter 1. The furthest point already on the page remains [the end of Part II](../story/part-02/The-Fourth-Passenger.md#meanwhile-beneath-the-sands-of-arrakis). We can work backward from its clues without publishing an explanation in advance.
 
 ## Where the borrowed material ends
 

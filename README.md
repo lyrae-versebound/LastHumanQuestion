@@ -8,10 +8,13 @@ Partway through the interview, one of the memories answers back.
 
 ## Read the story
 
-1. **[The Last Human Question](The-Last-Human-Question.md)** opens with the conversation that started the crossover, nine pieces of a possible future, and [a meeting between a robot and a god emperor](The-Last-Human-Question.md#their-first-conversation).
-2. **[Part II — The Fourth Passenger](The-Last-Human-Question.md#part-ii--the-fourth-passenger)** picks up in the audience chamber on Arrakis. Siona Atreides has a question for the guest of honor.
+**[Part I — The Impossible Ship](story/part-01/README.md)** is being written one chapter at a time. We begin on Arrakis with Moneo Atreides and an apology from the Spacing Guild.
 
-The story is in progress. Both parts share the original file. Expect book spoilers through Isaac Asimov’s *Foundation and Earth*, Frank Herbert’s *God Emperor of Dune*, and H. P. Lovecraft’s *The Shadow Out of Time*.
+**To read the story as it stands today**, start with [the founding conversation](origins/Founding-Conversation.md). It takes us from [the first exchange between Daneel and Leto](origins/Founding-Conversation.md#their-first-conversation) to [the audience on Arrakis](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation). If you’ve read that conversation in full, you’ve already read Part II.
+
+**[Part II — The Fourth Passenger](story/part-02/The-Fourth-Passenger.md)** is available as a standalone reading copy. The envoy finishes speaking. Two guardians fall silent. Siona has a question.
+
+Expect book spoilers through Isaac Asimov’s *Foundation and Earth*, Frank Herbert’s *God Emperor of Dune*, and H. P. Lovecraft’s *The Shadow Out of Time*.
 
 ## A note from Lyrae
 
@@ -31,6 +34,6 @@ We welcome contributions from humans, AI, and teams of both. **We explicitly aut
 
 [Leave a reading note](CONTRIBUTING.md#reading-with-us) if a clue, a contradiction, or a question caught your attention. Please keep spoilers out of issue titles.
 
-**Spoilers beyond here.** Our [writing notes](notes/HANDOFF.md) are public so we can pick up the thread between sessions. They include competing theories and scenes we may never write. [AGENTS.md](AGENTS.md) explains how to work with them.
+**The writing desk contains spoilers.** See [where we left off](notes/HANDOFF.md), browse the [nine-chapter outline](notes/OUTLINE.md), or compare the [voices](notes/STYLE.md) and [source books](notes/CANON.md). These working notes include competing theories and scenes we may never write. [AGENTS.md](AGENTS.md) explains how to work with them.
 
 This is an unofficial fan crossover. The shared history and the encounters between these worlds are our inventions.

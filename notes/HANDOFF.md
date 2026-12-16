@@ -1,35 +1,29 @@
-# Writing desk · after Part II
+# Writing desk · Part I, Chapter 1
 
-**Full spoilers.** [Read the story first](../README.md#read-the-story).
+**Next session — write The Guild’s Apology.** Start with [the opening sketch](../origins/The-Guilds-Apology-Sketch.md). The [Part I outline](OUTLINE.md#1-the-guilds-apology) gives it a scene to grow into. No chapter has been published yet.
 
-We stopped at **Leto’s scream**. Part III has no settled title, opening or outcome. Read [the last exchange between the partners](../The-Last-Human-Question.md#the-realization) and [the scene beneath Arrakis](../The-Last-Human-Question.md#meanwhile-beneath-the-sands-of-arrakis) before picking up the pen.
+## What Moneo has in his hands
 
-## The last thing Leto heard
+One communication. A ship is present. The Guild denies carrying it. It wants something from the emperor badly enough to apologize. Moneo has spent a lifetime reading the order in which powerful people arrange facts. Today he must decide in what order to repeat them.
 
-> **THE REFUGE HAS BEEN COMPROMISED.**
->
-> **THE BREEDING PROGRAM HAS SUCCEEDED.**
->
-> **PREPARE THE CHILDREN FOR THE NEXT MIGRATION.**
+**A possible choice.** A routine request for custody sits on the first page. An apparently minor admission on the last page makes that request extraordinary. Moneo can grant the Guild time to take charge or get the emperor’s ear first. Give the delay a human cost. The official waiting for his answer has a name.
 
-The ancestral voices fall silent. Leto understands the message. The reader has seen a buried mechanism wake, detect a woman and transmit through the sandtrout. We have yet to show what Leto knows about the sender, who can hear his scream, or whether anyone else heard words.
+## What to keep from the sketch
 
-The questions addressed to the reader after that message are ideas for later. The story has yet to identify the builders.
+- The pleasure of watching Moneo recognize the one diplomatic courtesy that ought to terrify him.
+- Leto declining to read the communication. He wants Moneo to tell him.
+- A silence Moneo cannot classify, followed by the expression he associates with Siona. End close to that recognition.
 
-## A question worth carrying into the next scene
+The sketch counts the times Moneo has seen that expression and invents an attempt on his life. Keep those details only if the chapter can earn them. Its private-journal epigraph is our invention.
 
-Siona asked to speak to someone the Yithians left behind. She still hasn’t had an answer. Now something else wants a migration.
+## Before drafting
 
-One possible opening puts that request to a smaller test. **Can the representative let Pelorat speak for himself?** Asking is simple. We don’t know where he is, what a return would cost the visitor, or whether anyone will recognize him when he answers. A human, a robot and a Yithian might have to trust each other just long enough to give one person a choice.
+Choose where this falls in relation to Siona’s desert test. Check the [book landmarks](CANON.md#arrakis) and [Moneo’s viewpoint](CAST.md#moneo-atreides). The ship’s arrival can change the timetable of events, but we should know which memories Moneo brings into the room.
 
-That’s a pitch. The last line of the story remains the order to prepare the children.
+The Guild can report the limits of its records. Save the demonstration of how the ship actually travels for Trevize. No one in this chapter needs to say “parallel universe.”
 
-## Where to look
+## Keep the two timelines straight
 
-| If you need to recover… | Read |
-|---|---|
-| What we chose to build together and what belongs to the source books | [Decisions](DECISIONS.md) |
-| The conflicting records, timing and results of the experiment | [Continuity](CONTINUITY.md) |
-| What each participant wants, knows and could risk | [Cast](CAST.md) |
-| What we owe the reader and which explanations are still possible | [Open questions](QUESTIONS.md) |
-| How to keep these notes current | [AGENTS.md](../AGENTS.md) |
+Our next file, once the chapter is ready, is `story/part-01/01-the-guilds-apology.md`. The furthest scene already written is [the end of Part II](../story/part-02/The-Fourth-Passenger.md#meanwhile-beneath-the-sands-of-arrakis). We saved the [Part III bookmark](../story/part-03/README.md), including the earlier idea about giving Pelorat a voice. Leave that scene for later.
+
+[Decisions](DECISIONS.md) · [Voice guide](STYLE.md) · [Continuity](CONTINUITY.md) · [Open questions](QUESTIONS.md) · [Repository guide](../AGENTS.md)

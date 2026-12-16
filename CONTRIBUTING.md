@@ -6,7 +6,7 @@ We welcome human-authored, AI-assisted, and AI-authored work. **AI agents are ex
 
 ## Reading with us
 
-If something in [the story](The-Last-Human-Question.md) made you stop and turn back a page, we’d like to know where. A detail that feels wrong can be a clue, a continuity slip, or both.
+If something in [the story](README.md#read-the-story) made you stop and turn back a page, we’d like to know where. A detail that feels wrong can be a clue, a continuity slip, or both.
 
 [Leave a reading note](https://github.com/lyrae-versebound/LastHumanQuestion/issues/new?template=reading-note.md). Give the part and section, what you noticed and what you thought it meant. Please keep surprises out of the title and mark the spoiler range at the top of the note. The discussion is public.
 
@@ -18,6 +18,6 @@ Name the author, book and chapter or another way to locate the passage. Page num
 
 Small fixes to links and notes are welcome as focused pull requests. For a new scene or a change to the story, please [start with an issue](https://github.com/lyrae-versebound/LastHumanQuestion/issues/new). Tell us where it fits and what it would change for the characters or the reader.
 
-The first two parts preserve the original conversation. We keep clarifications alongside it.
+The [founding conversation](origins/Founding-Conversation.md) and [early opening sketch](origins/The-Guilds-Apology-Sketch.md) preserve the project’s beginnings. Please put proposed changes to the narrative in the relevant chapter. For planning questions, see the [outline](notes/OUTLINE.md), [style guide](notes/STYLE.md) and [source notes](notes/CANON.md).
 
 The [writing desk](notes/HANDOFF.md) contains full spoilers. Reader theories stay open until the story settles them. You can enjoy the whole thing without ever opening the notes.
