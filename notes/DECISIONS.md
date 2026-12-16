@@ -34,6 +34,12 @@ These are choices about the project. For evidence inside the story, see [continu
 
 Keep the editable chapters in `story/` and the typeset editions in `reading-copies/`. The [Chapter 2 PDF](../reading-copies/part-01/02-a-navigational-discrepancy.pdf) follows the same part and chapter numbering as its source.
 
+## 2026-12-16 · Chapters 3 and 4 published
+
+[Three Visitors](../story/part-01/03-three-visitors.md) gives Siona a purpose of her own at the landing. The driver’s request puts the promise of free departure to the test. Duncan’s hand under Siona’s page gives both of them a part in the record they will later dispute.
+
+[The Historian and the God](../story/part-01/04-the-historian-and-the-god.md) lets each man meet someone he has rehearsed talking to. The interview ends when Leto reports that a man in Massachusetts wants to see Pelorat. Leave that man’s identity open for the bedside scene.
+
 ## Where the borrowed material ends
 
 | Starting point | What we added |

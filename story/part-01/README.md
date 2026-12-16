@@ -8,7 +8,9 @@ The Spacing Guild has sent the God Emperor an apology. Moneo Atreides has spent 
 
 1. [The Guild’s Apology](01-the-guilds-apology.md) · [PDF, 10 pages](../../reading-copies/part-01/01-the-guilds-apology.pdf)
 2. [A Navigational Discrepancy](02-a-navigational-discrepancy.md) · [PDF, 19 pages](../../reading-copies/part-01/02-a-navigational-discrepancy.pdf)
-3. *Three Visitors* — planned
+3. [Three Visitors](03-three-visitors.md) · [PDF, 21 pages](../../reading-copies/part-01/03-three-visitors.pdf)
+4. [The Historian and the God](04-the-historian-and-the-god.md) · [PDF, 24 pages](../../reading-copies/part-01/04-the-historian-and-the-god.pdf)
+5. *The Massachusetts Physician* — planned
 
 After Chapter 1, you can compare the [original opening sketch](../../origins/The-Guilds-Apology-Sketch.md) with the published version.
 

@@ -18,7 +18,7 @@ Vey knows exactly how to conceal a failure of the Guild’s monopoly. He wrote t
 
 ## Siona Atreides
 
-When two rulers and a visitor from deep time discuss extinction, Siona asks for a witness they have left out. She also writes down the names of three travelers. Both acts matter. Give her an ordinary reason to notice something before reaching for her ancestry.
+In [Chapter 3](../story/part-01/03-three-visitors.md), Siona wants a flying lesson and an audience for the pilot in the orchard. Pelorat’s ride makes her reconsider taking Trevize there. She writes down the visitors’ names because she has made a memorable mistake introducing guests before. In Part II she asks for a witness the two guardians and the visitor have left out.
 
 She [remembers an intrusion](../story/part-02/The-Fourth-Passenger.md#group-three--siona) she cannot describe. Let her decide how much access anyone gets to her experience. The Bene Gesserit already have her genetic records. We haven’t heard what she thinks of that.
 
@@ -29,6 +29,8 @@ Daneel can wait a very long time for a good answer. [Two point seven seconds of 
 He has stopped his own work on Galaxia. He still cares about the settlement that gets cut off, goes hungry and never learns what killed its neighbors. What could he give those people that they could use without ever contacting him again?
 
 ## Leto II Atreides
+
+In [Chapter 4](../story/part-01/04-the-historian-and-the-god.md) he can supply a horse’s price, yet he’s waited years for someone to ask whether he regretted selling it. When Pelorat mentions a person twenty thousand years old, Leto clears the rest of his day.
 
 He can make a political argument out of a personal wound. He can also [hear what the man across from him refuses to say](../origins/Founding-Conversation.md#their-first-conversation). His confidence rests partly on access to a great many human lives. At the very moment he most needs a second opinion, they have all gone quiet.
 
@@ -41,6 +43,8 @@ Give him a prosaic question about a door, a timetable or a witness’s job. Let 
 Daneel’s affection is precious evidence of recognition. It cannot settle where this Elijah came from.
 
 ## Janov Pelorat and the Yithian representative
+
+In [the interview](../story/part-01/04-the-historian-and-the-god.md), Pelorat corrects his own account of his offer to Daneel. He volunteered while Bliss was out of the room. She asks the question about the shelf that changes the course of the interview. Remember that conversation when he considers volunteering again.
 
 Keep two places in the cast. Pelorat is a historian who went looking for a witness to ancient Earth. He [volunteered his body](../story/part-02/The-Fourth-Passenger.md#part-ii--the-fourth-passenger). He may have questions of his own about the places he has been.
 

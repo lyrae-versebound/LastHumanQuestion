@@ -20,6 +20,10 @@ After seventeen years with [permission to go](../story/part-01/01-the-guilds-apo
 
 He could follow the Fish Speaker’s actions before they occurred. Moneo recognizes an expression he has seen in connection with Siona. Keep the comparison open until someone can distinguish a property of the ship from one of its passengers or its passage.
 
+## Who asked Pelorat to move?
+
+[Leto places the request in Massachusetts](../story/part-01/04-the-historian-and-the-god.md). Who has the view from which Pelorat’s old position was inconvenient? What could the young doctor repeat accurately in 1908, before the newspaper gave him a second version twenty years later?
+
 ## Who was left behind?
 
 [Siona’s request](../story/part-02/The-Fourth-Passenger.md#part-ii--the-fourth-passenger) remains unanswered. The representative reports that messages from the abandoned came to say the same thing. Did the senders lose their individuality, learn a common truth or find the only sentence that could get through?

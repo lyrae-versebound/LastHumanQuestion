@@ -1,21 +1,22 @@
-# Writing desk · Part I, Chapter 3
+# Writing desk · Part I, Chapter 5
 
-**Next session — Three Visitors** (working title). Pick up at the landing on Arrakis through Siona’s eyes. Read [Moneo’s orders from Leto](../story/part-01/01-the-guilds-apology.md), [the last call from orbit](../story/part-01/02-a-navigational-discrepancy.md) and the [chapter outline](OUTLINE.md#3-three-visitors).
+**Next session — The Massachusetts Physician** (working title). Start with the last exchange in [Chapter 4](../story/part-01/04-the-historian-and-the-god.md), then read [the outline](OUTLINE.md#5-the-massachusetts-physician) and [the source notes](CANON.md#massachusetts).
 
-## What the two sides know
+## A question still waiting for an answer
 
-Duncan has orders to meet the party and report even the things he would ordinarily leave out. Siona needs her own reason to be there. Who gets to decide whether the travelers go with him?
+Pelorat wants the physician’s exact words. Did he repeat his patient’s strange expression when he asked what it meant? A reply from the patient could tell us which words the doctor got right.
 
-Pelorat has told the others that Idaho will meet them and they may leave again. The travelers have been getting by with an old language of commerce, drawings and a library. Give the first conversation on the ground enough time for somebody to misunderstand a courtesy.
+Try the bedside in Arkham early on May 15, 1908, through the youngest attending physician’s eyes. Give him a reason to remember what he was doing with his hands. Keep the newspaper, the egg and the knife at the breakfast table twenty years later. If a detail crosses that interval, let the reader recognize it.
 
-Trevize wants to know whether any ships call at Earth. By the end of the scene, Pelorat may have discovered a better question to put to the emperor.
+Back in Onn, Pelorat has moved the yellow chair out of the sunlight. Leto says a gentleman in Massachusetts wants a better look at him. The reader hasn’t seen who asked. Keep the [proposed encounter](../origins/Founding-Conversation.md#3-something-is-wrong-with-other-memory) and the [other unknown voices](QUESTIONS.md#how-many-mysteries-are-hiding-under-one-name) distinct.
 
-## Promises to keep
+## Still in play
 
-- Give Siona an everyday reason to write down the names Golan Trevize, Janov Pelorat and Bliss. Let Pelorat help with the spelling. Read [the later comparison with Duncan](../story/part-02/The-Fourth-Passenger.md#a-detective-arrives) before drafting. Save that discovery for Part II.
-- Trevize, Pelorat and Bliss heard [Vey’s private question](CONTINUITY.md#a-navigational-discrepancy). A test Jump, a trip to Chusuk and a call between worlds remain possibilities.
-- Bliss has cut herself off from Gaia. Fallom remains on the Moon. The five days for the ship to report begin when it leaves the Moon. See [the source notes](CANON.md#the-far-star).
+- Leto and Pelorat share an old schoolroom dialect. Pelorat interprets for Bliss and Trevize. Vey helps Siona. Keep track of who hears what.
+- Leto knows of someone twenty thousand years old. Pelorat hasn’t told him in their shared language who or what Daneel is.
+- Trevize has charts to compare. The five days for the ship to report run from departure from the Moon. Bliss has yet to reconnect with Gaia. The return Jump, Vey’s passage and the call to Chusuk remain open.
+- Keep Siona’s journal for [the comparison in Part II](CONTINUITY.md#baleys-case). Leave the [Part III bookmark](../story/part-03/README.md) in place.
 
-Use `story/part-01/03-three-visitors.md` if the title holds. Keep the draft for review. The [Part III bookmark](../story/part-03/README.md) preserves the later stopping point.
+Use `story/part-01/05-the-massachusetts-physician.md` if the title holds. Keep the draft for review.
 
 [Decisions](DECISIONS.md) · [Continuity](CONTINUITY.md) · [Open questions](QUESTIONS.md) · [Repository guide](../AGENTS.md)

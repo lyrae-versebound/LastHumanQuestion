@@ -12,6 +12,10 @@ Partway through the interview, one of the memories answers back.
 
 **[Chapter Two — A Navigational Discrepancy](story/part-01/02-a-navigational-discrepancy.md)** · [Read the PDF](reading-copies/part-01/02-a-navigational-discrepancy.pdf). Aboard the *Far Star*, Golan Trevize has a problem. His calculations were right.
 
+**[Chapter Three — Three Visitors](story/part-01/03-three-visitors.md)** · [Read the PDF](reading-copies/part-01/03-three-visitors.pdf). Duncan Idaho has orders to meet the visitors. Siona Atreides wants an hour with the pilot.
+
+**[Chapter Four — The Historian and the God](story/part-01/04-the-historian-and-the-god.md)** · [Read the PDF](reading-copies/part-01/04-the-historian-and-the-god.pdf). Janov Pelorat has been rehearsing this interview. So has the God Emperor.
+
 [Part I — The Impossible Ship](story/part-01/README.md) is appearing one chapter at a time. To read ahead, follow [the founding conversation](origins/Founding-Conversation.md) through [the audience on Arrakis](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation). It includes the original version of Part II.
 
 **[Part II — The Fourth Passenger](story/part-02/The-Fourth-Passenger.md)** is available as a standalone reading copy. The envoy finishes speaking. Two guardians fall silent. Siona has a question.

@@ -2,7 +2,7 @@
 
 [Writing desk](HANDOFF.md) · [Voices](STYLE.md) · [Source books](CANON.md) · [Reading order](../README.md#read-the-story)
 
-**Working outline with spoilers through Part II.** Chapters 1 and 2 are published. Chapters 3–9 are provisional. The old discussion also has nine sections, in a different order. Use the links below to find material we can dramatize. The story can change as we write it.
+**Working outline with spoilers through Part II.** Chapters 1–4 are published. Chapters 5–9 are provisional. The old discussion also has nine sections, in a different order. Use the links below to find material we can dramatize. The story can change as we write it.
 
 A ship arrives without permission. For a while everybody wants to know who had the right to let it in. By the end, a man is offering a stranger the use of his body, and the question of permission has become much harder.
 
@@ -26,21 +26,19 @@ Pelorat finds a common language in an old contract. A dispute over the ship’s 
 
 ## 3. Three Visitors
 
-*Siona · the landing · names and loyalties*
+*Siona · the landing at Onn · [Read the chapter](../story/part-01/03-three-visitors.md)*
 
-Get Siona and Duncan to the landing together for different reasons. Duncan has orders to keep the visitors safe. Siona wants to know whose custody that will mean. A functionary takes titles for an official report. Siona wants names.
+Siona trades a flying lesson for the promise of one. She writes down the visitors’ names so she can introduce them. When an act of courtesy sends Pelorat away alone, the question of who can order his car back to the ship becomes urgent. Siona has plans of her own for Trevize and a reason to reconsider them.
 
-Pelorat helps her spell his. Give Duncan a small part in the exchange, something the reader will remember when he and Siona later [disagree about the landing](../story/part-02/The-Fourth-Passenger.md#a-detective-arrives). She closes her journal and gets on with the business of the day. Resist the temptation to count the lines.
-
-By the time the party moves indoors, Pelorat has learned that the emperor might remember Earth.
+**Pass to Chapter 4.** Pelorat wants to ask the man whose voice Leto borrowed where he learned the tune of Liet’s March. Siona asks to come along.
 
 ## 4. The Historian and the God
 
-*Pelorat · an audience · curiosity rewarded*
+*Pelorat · an audience beneath Onn · [Read the chapter](../story/part-01/04-the-historian-and-the-god.md)*
 
-Give Pelorat the happiest half hour of his career. He brings two incompatible versions of an old Earth custom. Leto laughs. Both are right, in different towns. For a moment Pelorat can see how much this man misses having somebody to tell.
+An illustration from a childhood book and a keepsake from Trevize’s naval service give Leto and Pelorat something neither could have supplied in rehearsal. Remembering his offer to Daneel, Pelorat asks who can still feel pleasure in an inherited life. Bliss finds a way to test the order of events in a memory.
 
-The interview turns to a particular lapse of memory [in a Massachusetts household](../origins/Founding-Conversation.md#3-something-is-wrong-with-other-memory). Pelorat asks for the physician’s exact words. Leto asks him to move his chair. Somebody would like a better look at him.
+**Pass to Chapter 5.** Leto mixes two moments in a physician’s life. Pelorat asks for the doctor’s exact words in 1908. Leto has him move his chair so a man in Massachusetts can see him better.
 
 ## 5. The Massachusetts Physician
 
