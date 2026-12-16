@@ -6,7 +6,7 @@ The Spacing Guild has sent the God Emperor an apology. Moneo Atreides has spent 
 
 ## Chapters
 
-1. [The Guild’s Apology](01-the-guilds-apology.md)
+1. [The Guild’s Apology](01-the-guilds-apology.md) · [PDF, 10 pages](../../reading-copies/part-01/01-the-guilds-apology.pdf)
 2. [A Navigational Discrepancy](02-a-navigational-discrepancy.md) · [PDF, 19 pages](../../reading-copies/part-01/02-a-navigational-discrepancy.pdf)
 3. *Three Visitors* — planned
 
