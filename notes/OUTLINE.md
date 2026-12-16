@@ -2,7 +2,7 @@
 
 [Writing desk](HANDOFF.md) · [Voices](STYLE.md) · [Source books](CANON.md) · [Reading order](../README.md#read-the-story)
 
-**Working outline with spoilers through Part II.** Chapter 1 is published. Chapters 2–9 are provisional. The old discussion also has nine sections, in a different order. Use the links below to find material we can dramatize. The story can change as we write it.
+**Working outline with spoilers through Part II.** Chapters 1 and 2 are published. Chapters 3–9 are provisional. The old discussion also has nine sections, in a different order. Use the links below to find material we can dramatize. The story can change as we write it.
 
 A ship arrives without permission. For a while everybody wants to know who had the right to let it in. By the end, a man is offering a stranger the use of his body, and the question of permission has become much harder.
 
@@ -16,13 +16,13 @@ Tavin Vey stops Moneo from signing away the visitors. The Guild factor has spent
 
 ## 2. A Navigational Discrepancy
 
-*Trevize · aboard the Far Star · a practical argument*
+*Trevize · aboard the Far Star · [Read the chapter](../story/part-01/02-a-navigational-discrepancy.md)*
 
-Go back to the jump, before the Guild’s first sighting. Trevize asks the computer to repeat a calculation he trusts. Bliss checks for a connection he takes for granted. Pelorat takes a keen interest in the first intelligible question from the planet below. They can understand each other well enough to argue about a word none of them use the same way. Try “Navigator.”
+Fallom wants to be able to call Trevize privately. The *Far Star* goes to check a relay station. The stars agree with the charts. The photograph of the station site and the inhabited planet below give the travelers reason to doubt the rest of their information. Bliss tests a memory with a tune.
 
-An official wants them to surrender the person responsible for the jump. Trevize has to decide how much to tell a stranger about [the ship’s computer](../origins/Founding-Conversation.md#2-first-contact-would-destabilize-both-civilizations). His answer puts Moneo’s decision to the test.
+Pelorat finds a common language in an old contract. A dispute over the ship’s Navigator ends when the other vessel breaks contact. Vey asks about Chusuk and hears the portable set ring.
 
-**Before writing this chapter**, settle [the departure from the Moon](CANON.md#the-far-star). Account for Fallom and the state of Daneel’s mind.
+**Pass to Chapter 3.** The travelers expect to meet a man named Idaho and understand they can leave again. Trevize wants to know whether ships call at Earth. The *Far Star* is still in orbit.
 
 ## 3. Three Visitors
 
@@ -54,9 +54,9 @@ Return to Leto. He looks for other cases. The voice recognizes him and is surpri
 
 *Daneel · the Moon · a missing ship*
 
-An overdue report from the *Far Star* could mean a dozen ordinary things. Let Daneel eliminate eleven. Show him having to choose how many minds to involve in a search whose object might be able to observe the searchers.
+In [Chapter 2](../story/part-01/02-a-navigational-discrepancy.md), Daneel agreed to send a ship if the *Far Star* failed to report within five days of leaving the Moon. A missed call could mean a dozen ordinary things. Let Daneel eliminate eleven. Show him having to choose how many minds to involve in a search whose object might be able to observe the searchers.
 
-Give him a route to Arrakis independent of the ship’s original arrival. One possibility is a return signal the visitors can send only if the Guild lets them use the computer again. Establish what it costs to follow it and what happens to Fallom. [Trevize’s reasons for choosing Galaxia](../origins/Founding-Conversation.md#5-asimov-actually-left-the-door-open-for-this) matter most when Daneel begins to doubt them.
+Give him a route to Arrakis independent of the ship’s original arrival. Could the relief ship reach the relay that answered Daneel, even though Trevize found a ridge in its place? Decide what the search costs Daneel and what happens to Fallom. [Trevize’s reasons for choosing Galaxia](../origins/Founding-Conversation.md#5-asimov-actually-left-the-door-open-for-this) matter most when Daneel begins to doubt them.
 
 ## 7. Two Guardians
 

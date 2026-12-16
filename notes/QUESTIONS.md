@@ -6,7 +6,15 @@
 
 ## Will Vey get home?
 
-[The Guild’s Apology](../story/part-01/01-the-guilds-apology.md) leaves a private question for the master of the ship. Can the travelers even locate Chusuk in their own history? Vey has already waited seventeen years with permission to go. Let him hear the answer.
+After seventeen years with [permission to go](../story/part-01/01-the-guilds-apology.md), Vey has [a conditional offer of passage](../story/part-01/02-a-navigational-discrepancy.md). How will Trevize test the return trip? Could Vey and his brother call each other across that distance?
+
+## Can Fallom get through?
+
+[Trevize planned to call Fallom](CONTINUITY.md#a-navigational-discrepancy) and let her call him back. What will Daneel find at the station if he sends a ship? Can Fallom still reach Trevize privately?
+
+## Which way did the fifth note go?
+
+[Bliss heard the flute follow Pelorat](CONTINUITY.md#a-navigational-discrepancy). What did Gaia retain of Fallom’s performance? Who could check it without first hearing Pelorat sing?
 
 ## What did Leto miss?
 

@@ -10,6 +10,8 @@ Partway through the interview, one of the memories answers back.
 
 **Start with [Chapter One — The Guild’s Apology](story/part-01/01-the-guilds-apology.md).** Moneo Atreides has spent a lifetime learning how to read a threat. An apology takes him longer.
 
+**[Chapter Two — A Navigational Discrepancy](story/part-01/02-a-navigational-discrepancy.md)** · [Read the PDF](reading-copies/part-01/02-a-navigational-discrepancy.pdf). Aboard the *Far Star*, Golan Trevize has a problem. His calculations were right.
+
 [Part I — The Impossible Ship](story/part-01/README.md) is appearing one chapter at a time. To read ahead, follow [the founding conversation](origins/Founding-Conversation.md) through [the audience on Arrakis](origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation). It includes the original version of Part II.
 
 **[Part II — The Fourth Passenger](story/part-02/The-Fourth-Passenger.md)** is available as a standalone reading copy. The envoy finishes speaking. Two guardians fall silent. Siona has a question.

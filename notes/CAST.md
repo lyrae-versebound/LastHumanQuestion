@@ -2,7 +2,7 @@
 
 [Writing desk](HANDOFF.md) · [Evidence](CONTINUITY.md) · [Open questions](QUESTIONS.md)
 
-**Full spoilers.** These are writing cues drawn from the first two installments. Possible choices below are invitations for a scene.
+**Full spoilers.** These writing cues draw on Parts I and II. Possible choices below are invitations for a scene.
 
 ## Moneo Atreides
 
@@ -14,7 +14,7 @@ Moneo recognizes a look on Leto’s face. Only twice has he seen it before, both
 
 An elderly Guild factor, an old adversary and a friend of Moneo’s. He remembers the wine they drank the day Moneo granted him a travel permit. Moneo remembers the flourish on his signature. Vey’s brother was alive on Chusuk at last word.
 
-Vey knows exactly how to conceal a failure of the Guild’s monopoly. He wrote the safer version himself. He risks his position to ask the strangers about passage. Leto authorizes his detention for protection. We have yet to see Vey formally resign or receive an answer.
+Vey knows exactly how to conceal a failure of the Guild’s monopoly. He wrote the safer version himself. He risks his position to ask the strangers about passage. Leto authorizes his detention for protection. In [Chapter 2](../story/part-01/02-a-navigational-discrepancy.md), Trevize offers passage if a short test Jump proves safe. Vey asks to hear the call signal a second time. We have yet to see him formally resign.
 
 ## Siona Atreides
 
@@ -51,6 +51,6 @@ The representative can discuss seven migrations with composure and still be shak
 | Character | A useful pressure to put on the scene |
 |---|---|
 | Duncan Idaho | He remembers a detective at work. What can he reconstruct about an interview without assuming the detective’s origin? |
-| Bliss | She can speak from inside Gaia. Let her explain what the others would lose by severing a connection they have only studied from outside. |
+| Bliss | After testing her memory of Fallom’s flute playing, she cuts herself off from Gaia. Let her tell us what it costs to do that and when she feels ready to reach out again. |
 | Golan Trevize | He chose a future for people he’ll never meet. What new evidence would make him reconsider his reasons? |
 | The young Speaker on Trantor | She followed a mathematical improvement back to an impossible change in the evidence. Give her ownership of the next test. |

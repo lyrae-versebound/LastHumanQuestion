@@ -16,9 +16,9 @@
 
 ## The Far Star
 
-**Isaac Asimov · *Foundation and Earth*, Chapter 21, “The Search Ends.”** Reread the lunar conversation before writing Trevize’s departure. Daneel’s failing brain, his proposed union with Fallom and Trevize’s concern about intelligences beyond the galaxy all matter. The [closing sequence](https://www.supersummary.com/foundation-and-earth/summary/) leaves material for us to resolve.
+**Isaac Asimov · *Foundation and Earth*, Chapter 21, “The Search Ends,” §§102–104.** Daneel describes his failing ability to make decisions and proposes a union with Fallom. In the lunar farewells, Fallom calls him Jemby and Bliss promises to remember her. Trevize explains his choice of Galaxia. The [closing sequence](https://www.supersummary.com/foundation-and-earth/summary/) leaves the union itself off the page.
 
-**Our bridge to Chapter 2.** The [landing witnessed by Siona and Duncan](../story/part-02/The-Fourth-Passenger.md#a-detective-arrives) has Trevize, Pelorat and Bliss. The *Far Star* cannot simply leave the Moon with the cast list silently shortened. One possibility is that Fallom stays with Daneel and the disappearance interrupts preparations for the union. Decide what Fallom understands and what Bliss believes she has promised. Establish the means by which Daneel can reach Arrakis separately in Chapter 6.
+**Our continuation.** [A Navigational Discrepancy](../story/part-01/02-a-navigational-discrepancy.md) adds Fallom’s request for a private call, the delay in the union, the relay, the five-day deadline and the flight to Arrakis. The fifth note of the tune, the marriage poem and the contract that lets Pelorat speak with the strangers are our inventions.
 
 **For the argument in Chapter 7.** Revisit the choice of Gaia in *Foundation’s Edge* and the discussion of the Zeroth Law in *Robots and Empire*. Keep the existing collective Gaia distinct from the proposed Galaxia. A single exchange overwhelming an entire galaxy is Daneel’s fear in our crossover. Nobody has demonstrated it.
 

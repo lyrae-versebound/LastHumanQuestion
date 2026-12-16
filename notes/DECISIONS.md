@@ -28,6 +28,12 @@ These are choices about the project. For evidence inside the story, see [continu
 
 [The Guild’s Apology](../story/part-01/01-the-guilds-apology.md) establishes the arrival shortly after Siona’s desert test. We kept the opening line and the closing memory of Siona from the sketch. The new epigraph gives Siona the first question. Tavin Vey gives the ship a human purpose before anyone on Arrakis understands how it works.
 
+## 2026-12-15 · Chapter 2 published
+
+[A Navigational Discrepancy](../story/part-01/02-a-navigational-discrepancy.md) follows one arrival from the other side. Fallom’s request gives Trevize a reason to make the trip. Vey gives him a reason to land.
+
+Keep the editable chapters in `story/` and the typeset editions in `reading-copies/`. The [Chapter 2 PDF](../reading-copies/part-01/02-a-navigational-discrepancy.pdf) follows the same part and chapter numbering as its source.
+
 ## Where the borrowed material ends
 
 | Starting point | What we added |

@@ -8,7 +8,7 @@
 
 The [original discussion of Part I](../origins/Founding-Conversation.md) blends a conversation, imagined scenes and possible outcomes. The [Yithian audience](../origins/Founding-Conversation.md#9-the-final-lovecraftian-revelation) leads directly into [Part II](../story/part-02/The-Fourth-Passenger.md#part-ii--the-fourth-passenger). The [proposed settlement](../origins/Founding-Conversation.md#8-the-two-guardians-finally-cooperate) remains a possibility. Daneel and Leto are still arguing over Galaxia and the Scattering.
 
-[Chapter 1](../story/part-01/01-the-guilds-apology.md) and [The Fourth Passenger](../story/part-02/The-Fourth-Passenger.md) are published narrative. The interview and warning in the table below still come from the founding conversation. Keep those provisional scenes distinct from what the reader has witnessed.
+[Chapter 1](../story/part-01/01-the-guilds-apology.md), [Chapter 2](../story/part-01/02-a-navigational-discrepancy.md) and [The Fourth Passenger](../story/part-02/The-Fourth-Passenger.md) are published narrative. The interview and warning in the table below still come from the founding conversation. Keep those provisional scenes distinct from what the reader has witnessed.
 
 The two guardians have opposite fears. A single exchange might put all of Galaxia within reach of a hostile mind. A scattered population might die alone before anyone realizes it needs help. In the imagined settlement, some communities could choose to live permanently beyond Daneel’s reach.
 
@@ -18,11 +18,24 @@ The two guardians have opposite fears. A single exchange might put all of Galaxi
 
 | Witness | Account | Limit |
 |---|---|---|
-| Tavin Vey | The Guild first observed the vessel fifty-three minutes before he tells Moneo. A Fish Speaker saw it earlier. The Guild accounted for every Navigator twice. | The time of arrival and the means of travel are still unknown. |
+| Tavin Vey | The Guild first observed the vessel fifty-three minutes before he tells Moneo. A Fish Speaker saw it earlier. The Guild accounted for every Navigator twice. | Vey doesn’t know when the ship arrived. |
 | Moneo | He withholds acknowledgment of the shipment and secures protection for Vey. He reports that the strangers asked the name of the planet. | He never speaks directly to the visitors in this chapter. |
 | Leto | Yesterday he saw the Fish Speaker point out the ship this morning. He says he looked right through it. | He saw her actions. Moneo’s comparison with Siona leaves the cause open. |
 
-Leto orders Idaho to meet the visitors and record even seemingly trivial details. He wants Vey to learn the answer about passage to Chusuk before the Guild does. He also asks Moneo to convey an apology to the Fish Speaker. None of those errands has been shown completed.
+Leto orders Idaho to meet the visitors and record even seemingly trivial details. He wants Vey to learn the answer about passage to Chusuk before the Guild does. He also asks Moneo to convey an apology to the Fish Speaker. We have yet to see Moneo deliver it.
+
+## A Navigational Discrepancy
+
+[Chapter 2](../story/part-01/02-a-navigational-discrepancy.md) begins on the Moon and ends in orbit over Arrakis.
+
+| Witness | Account | Limit |
+|---|---|---|
+| Trevize | Fallom stays with Daneel. He agrees to postpone the union until she can try her transmitter and to send a ship if the *Far Star* fails to report within five days of departure. | The first Jump takes place on the third day. We haven’t seen a relief ship leave. |
+| Trevize and Pelorat | A second set of stars confirms the planned position within the precision of the display. The crew’s photograph shows an intact ridge where Daneel’s photograph shows a cut for the station. | The crew hasn’t landed on the smaller moon to inspect the site. |
+| Bliss | She hears Fallom’s flute follow Pelorat up on the fifth note as she recalls the tune she stored on Gaia. She cuts herself off from Gaia. | No one establishes which way Fallom played it. |
+| Pelorat | A marriage poem and a sample contract give him a way to speak to the other ship. Its crew asks for the Navigator and offers to extract a man from the desk. | Trevize says a factory made the instruments. No one boards to inspect them. |
+
+Pelorat relays permission to land and leave freely. Idaho will meet them. The woman leaves. With Bliss present and Pelorat interpreting, Vey shows Trevize how to locate Chusuk. Trevize offers passage if a short test Jump convinces him he can get back. Vey hears the portable hyperwave set ring twice. The hyperwave demonstration links two rooms aboard the ship. The call to Vey uses ordinary radio.
 
 ## The audience and the two investigations
 
