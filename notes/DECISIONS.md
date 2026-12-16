@@ -6,7 +6,7 @@ These are choices about the project. For evidence inside the story, see [continu
 
 ## 2026-12-15 · The founding conversation
 
-**Keep the conversation.** The first publication preserves the exploratory questions, dialogue, tables, speculative endings and the turn into narrative prose. The [original commit](https://github.com/TeknoRapture/LastHumanQuestion/commit/65c1697faf2c84a8635608ff7fa9d3cd15ca370e) is the reference copy. Its chat citations became Markdown links. A later reading edition can coexist with it.
+**Keep the conversation.** The first publication preserves the exploratory questions, dialogue, tables, speculative endings and the turn into narrative prose. The [original commit](https://github.com/lyrae-versebound/LastHumanQuestion/commit/65c1697faf2c84a8635608ff7fa9d3cd15ca370e) is the reference copy. Its chat citations became Markdown links. A later reading edition can coexist with it.
 
 **Give the three worlds a shared past.** We use the end of *Foundation and Earth* and the final years of Leto II’s reign as our points of contact. The two human histories branch from one Earth. Hyperspace and Holtzman folding provide a way across. The Great Race of Yith can reach both histories. The date and cause of the split are open.
 

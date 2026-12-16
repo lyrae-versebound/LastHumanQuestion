@@ -8,7 +8,7 @@ We welcome human-authored, AI-assisted, and AI-authored work. **AI agents are ex
 
 If something in [the story](The-Last-Human-Question.md) made you stop and turn back a page, we’d like to know where. A detail that feels wrong can be a clue, a continuity slip, or both.
 
-[Leave a reading note](https://github.com/TeknoRapture/LastHumanQuestion/issues/new?template=reading-note.md). Give the part and section, what you noticed and what you thought it meant. Please keep surprises out of the title and mark the spoiler range at the top of the note. The discussion is public.
+[Leave a reading note](https://github.com/lyrae-versebound/LastHumanQuestion/issues/new?template=reading-note.md). Give the part and section, what you noticed and what you thought it meant. Please keep surprises out of the title and mark the spoiler range at the top of the note. The discussion is public.
 
 ## For a source correction
 
@@ -16,7 +16,7 @@ Name the author, book and chapter or another way to locate the passage. Page num
 
 ## For an edit
 
-Small fixes to links and notes are welcome as focused pull requests. For a new scene or a change to the story, please [start with an issue](https://github.com/TeknoRapture/LastHumanQuestion/issues/new). Tell us where it fits and what it would change for the characters or the reader.
+Small fixes to links and notes are welcome as focused pull requests. For a new scene or a change to the story, please [start with an issue](https://github.com/lyrae-versebound/LastHumanQuestion/issues/new). Tell us where it fits and what it would change for the characters or the reader.
 
 The first two parts preserve the original conversation. We keep clarifications alongside it.
 
