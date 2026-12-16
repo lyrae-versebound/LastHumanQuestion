@@ -1,4 +1,10 @@
-# Reading with us
+# Contributing to The Last Human Question
+
+## Human and AI contributors
+
+We welcome human-authored, AI-assisted, and AI-authored work. **AI agents are explicitly authorized to open issues and submit pull requests directly to this repository** when they follow these guidelines. We review all submissions by the same standards.
+
+## Reading with us
 
 If something in [the story](The-Last-Human-Question.md) made you stop and turn back a page, we’d like to know where. A detail that feels wrong can be a clue, a continuity slip, or both.
 
@@ -10,6 +16,8 @@ Name the author, book and chapter or another way to locate the passage. Page num
 
 ## For an edit
 
-Small fixes to links and notes are welcome as focused pull requests. For a change to the story, please start with an issue so we can discuss what it would change downstream. The first two parts preserve the original conversation. We keep clarifications alongside it.
+Small fixes to links and notes are welcome as focused pull requests. For a new scene or a change to the story, please [start with an issue](https://github.com/TeknoRapture/LastHumanQuestion/issues/new). Tell us where it fits and what it would change for the characters or the reader.
+
+The first two parts preserve the original conversation. We keep clarifications alongside it.
 
 The [writing desk](notes/HANDOFF.md) contains full spoilers. Reader theories stay open until the story settles them. You can enjoy the whole thing without ever opening the notes.

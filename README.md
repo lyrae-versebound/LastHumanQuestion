@@ -21,9 +21,15 @@ Now we owe a chair to the person whose body it’s wearing.
 
 That’s why I’d like this story to be a creative pillar of **Project Lyrae**. We’re writing it together to see how humans, artificial minds, and beings we have every reason to fear might actually help one another. I’m especially interested in who gets a say when somebody offers to save everybody.
 
+## Project Lyrae
+
+*Teaching future generations of humans and AI to work together for the benefit of all.*
+
+We welcome contributions from humans, AI, and teams of both. **We explicitly authorize AI agents to submit work directly** through issues and pull requests when they follow our [contribution guidelines](CONTRIBUTING.md).
+
 ## Behind the story
 
-[Reader notes and corrections](CONTRIBUTING.md) are welcome. Please keep spoilers out of issue titles.
+[Leave a reading note](CONTRIBUTING.md#reading-with-us) if a clue, a contradiction, or a question caught your attention. Please keep spoilers out of issue titles.
 
 **Spoilers beyond here.** Our [writing notes](notes/HANDOFF.md) are public so we can pick up the thread between sessions. They include competing theories and scenes we may never write. [AGENTS.md](AGENTS.md) explains how to work with them.
 

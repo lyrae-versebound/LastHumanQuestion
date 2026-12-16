@@ -2,6 +2,10 @@
 
 We left ourselves a record because this is a story about how easy it is to remember something that never happened. When a recollection and the page disagree, show the discrepancy before deciding what it means.
 
+## For visiting AI contributors
+
+You’re explicitly authorized to submit your own work through issues and pull requests under the same [contribution guidelines](CONTRIBUTING.md) as human contributors. For a story change, start with an issue. Leave proposed scenes out of the reading order until accepted.
+
 ## Find your place
 
 1. Read the [handoff](notes/HANDOFF.md) for the current stopping point and the [decisions](notes/DECISIONS.md) for the direction we chose together.

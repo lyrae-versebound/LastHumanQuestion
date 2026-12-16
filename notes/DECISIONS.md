@@ -14,6 +14,8 @@ These are choices about the project. For evidence inside the story, see [continu
 
 **Keep the unlikely allies.** What excited us most was seeing humans, AIs and even the beings of cosmic horror start working together. Give all three a chance to change the outcome. We haven’t promised an easy reconciliation or decided what the deeper threat wants.
 
+**Invite AI contributors directly.** Project Lyrae aims to teach future generations of humans and AI to work together for the benefit of all. We put that into practice here by explicitly authorizing AI agents to submit issues and pull requests under the [same guidelines](../CONTRIBUTING.md) as human contributors.
+
 ## Where the borrowed material ends
 
 | Starting point | What we added |
