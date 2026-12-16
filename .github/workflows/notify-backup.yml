@@ -1,0 +1,21 @@
+name: Request a story backup
+
+on: [push, workflow_dispatch]
+
+permissions: {}
+
+jobs:
+  notify:
+    if: github.repository_id == '1498544400'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Request a fresh copy of all branches and tags
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.LHQ_BACKUP_ACTIONS }}
+          TARGET: ${{ secrets.LHQ_BACKUP_TARGET }}
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN" && test -n "$TARGET" || { echo 'Missing backup configuration'; exit 1; }
+          gh api --silent -X POST "repos/$TARGET/actions/workflows/lhq-backup.yml/dispatches" -f ref=main
